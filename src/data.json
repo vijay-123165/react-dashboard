@@ -1,0 +1,19 @@
+{
+  "categories": [
+    {
+      "id": "cspm-exec",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": "w1", "name": "Summary", "text": "Executive summary text..." },
+        { "id": "w2", "name": "Risks", "text": "Open risks and issues..." }
+      ]
+    },
+    {
+      "id": "security-ops",
+      "title": "Security Operations",
+      "widgets": [
+        { "id": "w3", "name": "Alerts", "text": "Number of alerts..." }
+      ]
+    }
+  ]
+}
